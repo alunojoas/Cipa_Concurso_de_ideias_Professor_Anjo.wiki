@@ -8,7 +8,7 @@ Jadielson Martinho;
 Lavínia wiliane.
 
 ## Github 
-https://github.com/rma98/CIPA---CONCURSO-DE-IDEIAS-PROFESSOR-ANJO
+
 
 ## User Stories
 
