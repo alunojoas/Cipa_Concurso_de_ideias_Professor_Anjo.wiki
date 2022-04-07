@@ -12,10 +12,10 @@ https://github.com/rma98/CIPA---CONCURSO-DE-IDEIAS-PROFESSOR-ANJO
 
 ## User Stories
 
-US1 - Cadastro de Usuários
-Como : um estudante;
-Eu quero: me cadastrar no sistema (CIPA).
-Para : inscrever ideias e também poder votar nas ideias dos demais.
+**US1 - Cadastro de Usuários**
+**Como : um estudante;**
+**Eu quero: me cadastrar no sistema (CIPA).**
+**Para : inscrever ideias e também poder votar nas ideias dos demais.**
 
 Cenário 01 : E-mail válido.
             Dado que : inserido um e-mail no campo "E-mail";
@@ -53,10 +53,10 @@ Cenário 07 : nome em branco.
   Então : deverá mostrar a mensagem "obrigatório".
 
 
- US2 - Login.
-Como : um usuário;
-Eu quero : poder logar no sistema cipa;
-Para : acessar a página Home.
+**US2 - Login.**
+**Como : um usuário;**
+**Eu quero : poder logar no sistema cipa;**
+**Para : acessar a página Home.**
 
 Cenário 01 : e-mail inválido.
 Dado que : o usuário click no campo "e-mail";
@@ -85,10 +85,10 @@ Cenário 04 : senha em branco.
  Então : o usuário irá entrar na página Home.
 
 
-US3 - inscrição de ideias/projetos.
-Como : usuário já cadastrado no sistema e estudante;
-Eu quero : cadastrar minha ideia/Projeto;
-Para : Poder apresentar no concurso de ideias.
+**US3 - inscrição de ideias/projetos.**
+**Como : usuário já cadastrado no sistema e estudante;**
+**Eu quero : cadastrar minha ideia/Projeto;**
+**Para : Poder apresentar no concurso de ideias.**
 
 Cenário 01 : Nome do líder inválido.
  Dado que : o usuário já cadastrado, entre na página "inscrições";
